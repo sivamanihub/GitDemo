@@ -11,6 +11,7 @@ import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import io.opentelemetry.exporter.logging.SystemOutLogRecordExporter;
 import sivamani.PagObjectModel.cartPages;
 
 public class AbstracComponents {
@@ -29,12 +30,14 @@ public class AbstracComponents {
 	
 	
 	
-
+ 
 	public void waitForElementToAppear(By findby) throws InterruptedException
 	{
 		WebDriverWait w=new WebDriverWait(d, Duration.ofSeconds(100));
 		w.until(ExpectedConditions.visibilityOfElementLocated(findby));
 		//Thread.sleep(5000);
+		
+		System.out.println("git purpose");
 	}
 	public void waitForWebElementToAppear(WebElement findby)
 	{
