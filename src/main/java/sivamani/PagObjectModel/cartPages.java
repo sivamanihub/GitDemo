@@ -37,7 +37,7 @@ public class cartPages extends AbstracComponents {
 	{
 		Boolean match	=cartproducts.stream().anyMatch(cartProduct->cartProduct.getText().equalsIgnoreCase(productName));
 		return match;
-		
+		System.out.println("sivamani git hub");
 	}
 	public void clickCheckOut()
 	{
