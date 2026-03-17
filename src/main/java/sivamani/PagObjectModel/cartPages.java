@@ -42,7 +42,10 @@ public class cartPages extends AbstracComponents {
 	public void clickCheckOut()
 	{
 		clickcheckout.click();
-		
+		System.out.println("sivamani git hub1");
+		System.out.println("sivamani git hub2");
+		System.out.println("sivamani git hub3");
+		System.out.println("sivamani git hub4");
 	}
 	
 	public boolean selectCountry(String countryName) throws InterruptedException
