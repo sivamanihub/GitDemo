@@ -65,6 +65,11 @@ public class cartPages extends AbstracComponents {
 	    boolean bl=cm.equalsIgnoreCase(s);// TODO Auto-generated method stub
 		return bl;
 	}
+	public boolean equalsIgnoreCase(String s) {
+		String cm=d.findElement(By.xpath("//h1[@class='hero-primary']")).getText();
+	    boolean bl=cm.equalsIgnoreCase(s);// TODO Auto-generated method stub
+		return bl;
+	}
 	
 	
 	
