@@ -41,6 +41,8 @@ public class myorder extends AbstracComponents {
 	public void clickCheckOut()
 	{
 		clickcheckout.click();
+		System.out.println("git hub asian time zone branch");
+		System.out.println("git hub asian time zone branch2");
 		
 	}
 	
